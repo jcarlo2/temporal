@@ -1,0 +1,9 @@
+version: 1
+default:
+  persistence:
+    defaultWorkflowRetention: 24h
+  matching:
+    maxTaskQueueActivitiesPerSecond: 1000
+namespaces:
+  default:
+    workflowExecutionRetentionTtl: 48h
